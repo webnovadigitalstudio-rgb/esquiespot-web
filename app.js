@@ -1,9 +1,9 @@
 (() => {
   const T = {
     es: {
-      nav1:"La escuela", nav2:"Clases", nav3:"Tarifas", nav4:"Contacto", nav5:"Patrocinadores", salta:"Ir al contenido", cta:"Reservar",
-      h_t:"Esquí y snowboard en Espot desde 1980",
-      h_txt:"Clases en la estación de Espot Esquí, desde los primeros deslizamientos hasta el nivel más técnico.",
+      nav1:"La escuela", nav2:"Clases", nav3:"Tarifas", nav4:"Contacto", salta:"Ir al contenido", cta:"Reservar",
+      h_tag:"Espot Esquí · Pallars Sobirà",
+      h_txt:"Clases de esquí y snowboard en la estación de Espot Esquí. Desde los primeros deslizamientos hasta el nivel más técnico.",
       h_b1:"Reserva tu clase", h_b2:"Ver tarifas",
       e_t:"Casi medio siglo enseñando a deslizarse en el Pirineo",
       e_p1:"La escuela nació en 1980 en la estación de Súper Espot, una de las pioneras del esquí en Cataluña, que hoy forma parte del grupo FGC con el nombre de Espot Esquí.",
@@ -29,9 +29,9 @@
       title:"Escola Esquí Espot · Clases de esquí y snowboard desde 1980"
     },
     ca: {
-      nav1:"L'escola", nav2:"Classes", nav3:"Tarifes", nav4:"Contacte", nav5:"Patrocinadors", salta:"Ves al contingut", cta:"Reservar",
-      h_t:"Esquí i snowboard a Espot des de 1980",
-      h_txt:"Classes a l'estació d'Espot Esquí, des de les primeres lliscades fins al nivell més tècnic.",
+      nav1:"L'escola", nav2:"Classes", nav3:"Tarifes", nav4:"Contacte", salta:"Ves al contingut", cta:"Reservar",
+      h_tag:"Espot Esquí · Pallars Sobirà",
+      h_txt:"Classes d'esquí i snowboard a l'estació d'Espot Esquí. Des de les primeres lliscades fins al nivell més tècnic.",
       h_b1:"Reserva la teva classe", h_b2:"Veure tarifes",
       e_t:"Gairebé mig segle ensenyant a lliscar al Pirineu",
       e_p1:"L'escola va néixer el 1980 a l'estació de Súper Espot, una de les pioneres de l'esquí a Catalunya, que avui forma part del grup FGC amb el nom d'Espot Esquí.",
@@ -117,7 +117,7 @@
 
   // capçalera
   const top = $(".top");
-  const onScroll = () => top.classList.toggle("solid", scrollY > 8);
+  const onScroll = () => top.classList.toggle("solid", scrollY > 60);
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
   const ham = $(".hamburguesa"), menu = $(".menu");
   const tanca = () => { menu.classList.remove("obert"); top.classList.remove("menu-obert"); ham.setAttribute("aria-expanded", "false"); document.body.style.overflow = ""; };
